@@ -19,11 +19,13 @@ jobs:
           java-version: '17'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
 
       - name: Install Android SDK packages
         run: |
-          sdkmanager "platform-tools" "platforms;android-29" "build-tools;29.0.2"
+          sdkmanager "platforms;android-29" "build-tools;29.0.2"
 
       - name: Switch to Java 8 for VIVOTO
         uses: actions/setup-java@v4
