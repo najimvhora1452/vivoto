@@ -33,10 +33,13 @@ jobs:
           distribution: temurin
           java-version: '8'
 
+      
       - name: Build Debug APK
         run: |
-          chmod +x gradlew
-          ./gradlew assembleDebug
+          curl -L https://services.gradle.org/distributions/gradle-5.4.1-bin.zip -o gradle.zip
+          unzip -q gradle.zip
+          ./gradle-5.4.1/bin/gradle assembleDebug --no-daemon
+          
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
