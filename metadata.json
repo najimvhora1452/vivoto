@@ -1,0 +1,5 @@
+{
+  "name": "VIVOTO (del.it)",
+  "description": "Smart video and photo inpainting editor with timeline trimming, frame masking, and result storage.",
+  "requestFramePermissions": []
+}
